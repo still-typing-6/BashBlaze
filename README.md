@@ -4,6 +4,16 @@
 > Where X=bash
 <img src="https://github.com/prajwalpd7/BashBlaze-7-Days-of-Bash-Scripting-Challenge/assets/71492927/0b952f89-187d-4d34-b174-8f918ccb5783" alt="Image" width="350" height="350">
 
+## Getting Started
+
+Follow these steps to begin the BashBlaze challenge.
+
+### Clone the repository
+
+```bash
+git clone https://github.com/prajwalpd7/BashBlaze-7-Days-of-Bash-Scripting-Challenge.git
+cd BashBlaze-7-Days-of-Bash-Scripting-Challenge
+
 ## About the Challenge
 
 Welcome to the BashBlaze: 7 Days of Bash Scripting Challenge! 🚀 This week-long challenge is designed to introduce you to the fundamentals of Bash scripting and sharpen your skills in a fast-paced, engaging format.
@@ -41,3 +51,10 @@ Share Your Progress: Feel free to showcase your daily scripts, You can share you
 ### Disclaimer
 
 The challenges and examples provided in this repository are meant for educational purposes.
+
+## Running Bash Scripts
+
+To run a bash script:
+
+```bash
+bash script.sh
